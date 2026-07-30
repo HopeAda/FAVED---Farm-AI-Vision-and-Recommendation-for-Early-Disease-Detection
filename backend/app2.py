@@ -16,6 +16,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from llama_cpp import Llama
 from ultralytics import YOLO
+from dotenv import load_dotenv
+
+load_dotenv()
 
 app = FastAPI()
 
@@ -34,18 +37,18 @@ SUPPORTED_LANGUAGES = ("English", "Hausa")
 # ---------------------------------------------------------------------------
 
 llm = Llama(
-    model_path=r"C:\Users\user\Desktop\crop-predict\backend\N-ATLaS.Q4_K_M.gguf",  # adjust to your actual file path
+    model_path=os.getenv("LLM_MODEL_PATH"),
     n_ctx=2048,
     n_threads=os.cpu_count() or 4,
     n_batch=512,
     verbose=False,
 )
 
-DETECTION_MODEL = YOLO(r"C:\Users\user\Desktop\crop-predict\backend\model.pt")
+DETECTION_MODEL = YOLO(os.getenv("DETECTION_MODEL_PATH"))
 CONFIDENCE_THRESHOLD = 0.5  # tune based on real-world behavior
 
-DOCS_FOLDER = r"C:\Users\user\Desktop\crop-predict\backend\CROP_DISEASES"
-CACHE_PATH = r"C:\Users\user\Desktop\crop-predict\recommendation_cache.json"
+DOCS_FOLDER = os.getenv("DOCUMENTS_FOLDER_PATH")
+CACHE_PATH = os.getenv("CACHE_PATH")
 
 # --- Concurrency guards: the loaded model objects are shared across
 # request threads once we run jobs in the background. ---
