@@ -167,10 +167,10 @@ Run **one** of the two backends:
 
 ```bash
 # Cached backend: fast, no live inference
-python app2.py
+uvicorn app2:app --host 0.0.0.0 --port 8000    
 
 # Live backend: real model inference
-python app.py
+uvicorn app:app --host 0.0.0.0 --port 8000    
 ```
 
 Then expose it via ngrok if the frontend needs to reach it remotely:
