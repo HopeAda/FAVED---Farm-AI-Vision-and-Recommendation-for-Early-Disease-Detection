@@ -1,6 +1,6 @@
 # FAVED Farm AI Vision and Recommendation for Early Disease Detection
 
-FAVED helps smallholder farmers diagnose crop diseases from a single photo and get plain-language treatment and prevention advice — in **English or Hausa**. A farmer snaps a picture of an affected cocoa or maize crop, a computer-vision model identifies the disease, and a language model turns that raw label into practical guidance: what caused it, how to treat it, and how to prevent it in future.
+FAVED helps smallholder farmers diagnose crop diseases from a single photo and get plain-language treatment and prevention advice in **English or Hausa**. A farmer snaps a picture of an affected cocoa or maize crop, a computer-vision model identifies the disease, and a language model turns that raw label into practical guidance: what caused it, how to treat it, and how to prevent it in future.
 
 The project pairs two systems:
 
