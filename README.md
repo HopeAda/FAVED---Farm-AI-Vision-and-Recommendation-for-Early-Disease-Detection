@@ -116,8 +116,9 @@ Runs the **actual trained models** end-to-end: the YOLOv11-based vision model de
 
 - Python
 - YOLOv11 (computer-vision detection, via transfer learning)
-- A language model for recommendation generation (cause, treatment, prevention text)
+- N-ATLAS language model for recommendation generation (cause, treatment, prevention text)
 - ngrok (tunnels the local backend to a public URL for the frontend to call)
+
 
 **Tooling:**
 
@@ -250,6 +251,13 @@ Update this value to match:
 
 ---
 
+### Demo Video
+
+https://github.com/user-attachments/assets/ee3bf0f2-01c9-4630-9191-ab1964fa747b
+
+
+---
+
 # Acknowledgement
 
 A huge thanks to the people behind this project:
@@ -271,3 +279,8 @@ National Center for Artificial Intelligence and Robotics(NCAIR)
 ---
 
 _By pairing a computer-vision diagnosis with a language model that explains it in plain terms, FAVED aims to close the gap between disease occurrence and expert response, a low-cost, scalable alternative to physical expert presence, and a foundation for future deployment._
+
+
+
+
+
